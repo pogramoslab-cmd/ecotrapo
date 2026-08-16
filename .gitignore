@@ -1,0 +1,14 @@
+# Local and generated files
+.atl/.skill-registry.cache.json
+.DS_Store
+Thumbs.db
+
+# Editor and environment files
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+
+# Local tooling output
+*.log
